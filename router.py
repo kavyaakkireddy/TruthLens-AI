@@ -1,8 +1,6 @@
-
 import os
 
 def identify_media(file_path):
-
     extension = os.path.splitext(file_path)[1].lower()
 
     image_formats = [".jpg", ".jpeg", ".png", ".webp"]
@@ -11,12 +9,9 @@ def identify_media(file_path):
 
     if extension in image_formats:
         return "image"
-
     elif extension in video_formats:
         return "video"
-
     elif extension in audio_formats:
         return "audio"
-
     else:
         return "unsupported"
